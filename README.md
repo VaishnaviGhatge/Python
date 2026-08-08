@@ -1,15 +1,24 @@
 # Python Practice
 
-This repository contains my Python programming practice exercises. It includes solutions to a series of assignments (as well as mini-projects and notes) to help build coding proficiency.
+A collection of Python programming exercises completed while learning Python fundamentals, this repository contains my Python programming practice exercises. It includes solutions to a series of assignments (as well as mini-projects and notes) to help build coding proficiency.
 
 ## Topics Covered
 
-- Python basics (variables, loops, conditionals)  
-- Data structures (lists, dictionaries, sets)  
-- Functions and modules  
-- File I/O and error handling  
-- Object-oriented programming in Python  
-- Additional topics (described in individual assignments)
+- Variables & Data Types
+- Conditional Statements
+- Loops
+- Functions
+- Strings
+- Lists
+- Tuples
+- Dictionaries
+- Sets
+- File Handling
+- Exception Handling
+- Object-Oriented Programming
+- Basic Algorithms
+- Pattern Printing
+- Number Problem
 
 ## Folder Structure
 
